@@ -1,4 +1,3 @@
-<!-- fallback_ChainNFTHub_20261219221439_75366 -->
 
 # ChainNFTHub
 
